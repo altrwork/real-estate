@@ -18,3 +18,7 @@ Install: `/plugin marketplace add <this repo>`, then `/plugin install brokerage-
 ## Adding a practice plugin
 
 Create `<name>/` with a `.claude-plugin/plugin.json`, add it to `.claude-plugin/marketplace.json`, run the sync script, and write its skills. Candidates: `leasing`, `property-management`, `capital-markets`.
+
+---
+
+Built by [altr](https://altrwork.com) in Tampa, FL. See our [Tampa Bay county records connector case study](https://altrwork.com/impact-cre-county-records-connector.html).
